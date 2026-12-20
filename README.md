@@ -23,8 +23,8 @@ I am currently working on : **how much physics can we recover from patterns, and
 
 ## Publications
 
-- **First author**, *Physical Review Letters* — `<Nonlinear Wavelength Selection in Surface Faceting under Electromigration, 2012, https://doi.org/10.1103/PhysRevLett.109.056101 >`
-- **Second author**, *ACS Omega* — `<Fingerprints of Conformational States of Human Hsp70 at Sub-THz Frequencies, 2016 , https://doi.org/10.1021/acsomega.6b00157 >`
+- **First author**, *Physical Review Letters* — `Nonlinear Wavelength Selection in Surface Faceting under Electromigration, 2012, https://doi.org/10.1103/PhysRevLett.109.056101 `
+- **Second author**, *ACS Omega* — `Fingerprints of Conformational States of Human Hsp70 at Sub-THz Frequencies, 2016 , https://doi.org/10.1021/acsomega.6b00157 `
 
 ## How I work
 
@@ -32,9 +32,9 @@ Every project aims to meet three standards: the physics is **validated** against
 
 ## Writing
 
-I write on LinkedIn about patterns, validation and representation: `<www.linkedin.com/in/fatimarafikbarakat>`
+I write on LinkedIn about patterns, validation and representation: `www.linkedin.com/in/fatimarafikbarakat`
 
 ## Contact
 
-`<www.linkedin.com/in/fatimarafikbarakat>`
+`www.linkedin.com/in/fatimarafikbarakat`
 
